@@ -8,5 +8,7 @@
 * Multivariate Joint probability
 
 _Expectation_ : 
-Defined as 
+Defined as
+
+ 
 ![](https://latex.codecogs.com/gif.latex?E%5Bx%5D%20%3D%20%5Csum_%7B1%7D%5E%7Bx%7D%20x%5Ccdot%20P_%7BX%7D%20%5Cleft%20%28%20x%20%5Cright%20%29) 
