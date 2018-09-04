@@ -1,1 +1,0 @@
-![](file:///Users/svegesna/Desktop/ISL%20Cover%202.jpg)
