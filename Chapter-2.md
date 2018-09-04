@@ -27,4 +27,4 @@ Where X and Y two random continous variables and two random variables are jointl
 
 As in the below diagram, joint PDF is basically the volume under the curve on set B
 
-https://github.com/Satyajitv/ESL/blob/master/Screen%20Shot%202018-09-04%20at%204.52.53%20PM.png
+![](https://github.com/Satyajitv/ESL/blob/master/Screen%20Shot%202018-09-04%20at%204.52.53%20PM.png)
