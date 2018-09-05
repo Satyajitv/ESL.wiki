@@ -50,4 +50,6 @@ Using the multiplication rule we can write the same equation as below,
 
 This equation again looks like Expectation, so can be written as,
 
-![](https://latex.codecogs.com/gif.latex?E_%7BX%7DE_%7BY%7CX%7D%28%5BY-f%28x%29%5D%5E%7B2%7D%20%7C%20X%3Dx%29) -- 2.11
+![](https://latex.codecogs.com/gif.latex?E_%7BX%7DE_%7BY%7CX%7D%28%5BY-f%28x%29%5D%5E%7B2%7D%20%7C%20X%3Dx%29)
+
+Proof for 2.11
