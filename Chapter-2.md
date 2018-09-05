@@ -25,6 +25,29 @@ Defined as,
 
 Where X and Y two random continous variables and two random variables are jointly continous if they can be described by a joint PDF and we should be able to calculate the associated probability using the above formula.
 
-As in the below diagram, joint PDF is basically the volume under the curve on set B
+As in the below diagram, joint PDF is basically the volume under the curve on set B, totally forming a 3d object.
 
 ![](https://github.com/Satyajitv/ESL/blob/master/Screen%20Shot%202018-09-04%20at%204.52.53%20PM.png)
+
+Now using the pre-req's the derivation of the 2.9 is as below,
+
+![](https://latex.codecogs.com/gif.latex?E%28Y-f%28x%29%29%5E%7B2%7D)
+
+Considering expectation of continous R.V and Joint PDF we can write the equation as,
+
+
+![](https://latex.codecogs.com/gif.latex?%5Cint%20%5Cint%20%5By-f%28x%29%5D%5E%7B2%7D%20Pr%28X%2CY%29%20dx%20dy)
+
+Using the multiplication rule we can write the same equation as below,
+
+![](https://latex.codecogs.com/gif.latex?%5Cint%20%5Cint%20%5By-f%28x%29%5D%5E%7B2%7D%20p%28x%29p%28y%7Cx%29dx%20dy)
+
+![](https://latex.codecogs.com/gif.latex?%5Cint%20%5Cint%20%5By-f%28x%29%5D%5E%7B2%7D%20p%28y%7Cx%29%20dy%20p%28x%29dx)
+
+![](https://latex.codecogs.com/gif.latex?%28%5Cint%20%5By-f%28x%29%5D%5E%7B2%7D%20p%28y%7Cx%29%20dy%20%29) part of the above equation is nothing but Expectation of function based on y, so we can write the equation as follows,
+
+![](https://latex.codecogs.com/gif.latex?%5Cint%20E_%7BY%7CX%7D%28%5BY-f%28x%29%5D%5E%7B2%7D%20%7C%20X%3Dx%29%20%5Ccdot%20p%28x%29dx)
+
+This equation again looks like Expectation, so can be written as,
+
+![](https://latex.codecogs.com/gif.latex?E_%7BX%7DE_%7BY%7CX%7D%28%5BY-f%28x%29%5D%5E%7B2%7D%20%7C%20X%3Dx%29)
