@@ -14,4 +14,4 @@ To get the minimum value of the convex equation, we will have to just apply deri
 
 ![](https://latex.codecogs.com/gif.latex?2%20E%5By%7Cx%5D%20%3D%202f)
 
-E[Y|X =x]
+f(x) = E[Y|X =x]
