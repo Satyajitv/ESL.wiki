@@ -1,1 +1,1 @@
-test
+![](https://latex.codecogs.com/gif.latex?f%28x%29%20%3D%20argmin%20E_%7BY/X%7D%20%28%5BY-c%5D%5E%7B2%7D%7C%20X%3Dx%5D%29)
