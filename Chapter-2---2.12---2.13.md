@@ -13,3 +13,5 @@ To get the minimum value of the convex equation, we will have to just apply deri
 ![](https://latex.codecogs.com/gif.latex?2%5Cint%20y%20Pr%28y%7Cx%29%20dy%20%3D%202f%20%5Cint%20Pr%28y%7Cx%29%20dy)
 
 ![](https://latex.codecogs.com/gif.latex?2%20E%5By%7Cx%5D%20%3D%202f)
+
+E[Y|X =x]
